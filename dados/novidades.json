@@ -1,0 +1,18 @@
+{
+  "materiais": {},
+  "itens": [
+    {
+      "id": "2026-12-29",
+      "data": "29/12/2026",
+      "titulo": "Constituição, auditoria e Tocantins: o que mudou em 2026",
+      "resumo": "Conferi as leis e normas de 2026 e acrescentei ao material o que mudou. Nada foi apagado: a regra antiga continua, porque a prova pode cobrar as duas.",
+      "mudancas": [
+        {"materia": "rfb-const", "nome": "Direito Constitucional", "titulo": "Cinco emendas à Constituição em 2026 (EC 139 a 143)", "texto": "Tribunais de Contas viram órgãos permanentes (EC 139). Agentes comunitários de saúde se aposentam mais cedo (EC 140). A jornada cai para 40 horas por semana, com 2 dias de descanso (EC 141). Nasce o Sistema Único de Segurança Pública e os municípios podem ter polícia (EC 142). Salários dos agentes públicos ficam públicos, pessoa por pessoa, e precatórios grandes passam por conciliação (EC 143).", "onde": "Tópicos 3 e 4, no fim, em \"Novidades de 2026 na Constituição\""},
+        {"materia": "rfb-tribaud", "nome": "Auditoria", "titulo": "Normas novas de fraude e de continuidade", "texto": "O Conselho Federal de Contabilidade revisou a norma de fraude (NBC TA 240 R2) e a de continuidade operacional (NBC TA 570 R1). Valem para auditorias de períodos que começam a partir de 1º de janeiro de 2027.", "onde": "Tópico 4, no fim"},
+        {"materia": "oc-audgov", "nome": "Auditoria Governamental", "titulo": "As mesmas normas novas de auditoria", "texto": "Resumo das duas normas revisadas pelo CFC, que servem de referência também no setor público.", "onde": "Tópico 1, no fim"},
+        {"materia": "oc-icms", "nome": "ICMS e Tocantins", "titulo": "Processo tributário do Tocantins e o IBS", "texto": "Uma Medida Provisória de maio de 2026 mudou a lei do processo tributário do Tocantins (Lei 1.288/2001): disputas sobre o IBS saem do estado e o Cocre é reorganizado. O Projeto de Lei 18/2026, que torna isso lei, estava na Assembleia em novembro.", "onde": "Tópico 4, no fim"},
+        {"materia": "rfb-prev", "nome": "Previdenciário", "titulo": "Tabela do INSS que se atualiza sozinha", "texto": "A tabela de contribuição continua a de 2026. Quando o governo publicar a de 2027, ela aparece sozinha logo abaixo, e a de 2026 continua no material.", "onde": "Tópico 3, na tabela de faixas"}
+      ]
+    }
+  ]
+}
