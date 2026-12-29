@@ -1,0 +1,7 @@
+{
+  "ano": 2026,
+  "vigencia": "1º de janeiro de 2026",
+  "cab": ["Faixa de salário de contribuição (R$)", "Alíquota"],
+  "faixas": [["Até 1.621,00", "7,5%"], ["1.621,01 a 2.902,84", "9%"], ["2.902,85 a 4.354,27", "12%"], ["4.354,28 a 8.475,55 (teto)", "14%"]],
+  "nota": "Tabela de 2026. Quando o governo publicar a de 2027, ela aparece aqui sozinha."
+}
