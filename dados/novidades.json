@@ -79,6 +79,35 @@
      "onde": "Tópico 4, no fim"
     }
    ]
+  },
+  {
+   "id": "2026-12-30b",
+   "data": "30/12/2026",
+   "titulo": "Copa do Mundo Feminina de 2027: tributos",
+   "resumo": "A Lei 15.621, de 29/12/2026, dá isenções e suspensões de tributos federais para quem organiza e trabalha na Copa Feminina de 2027. É um regime temporário e específico: a regra geral continua no material.",
+   "mudancas": [
+    {
+     "materia": "rfb-aduaneira",
+     "nome": "Legislação Aduaneira",
+     "titulo": "O que entra no país sem pagar tributo",
+     "texto": "Bens que se gastam no uso entram com isenção; bens duráveis de até US$ 2.200 também; equipamentos maiores entram em admissão temporária, com tributo suspenso, e precisam voltar para fora ou ser doados no prazo.",
+     "onde": "Tópico 4, no fim"
+    },
+    {
+     "materia": "rfb-legtrib",
+     "nome": "Legislação Tributária",
+     "titulo": "Quem deixa de pagar o quê",
+     "texto": "Contratadas da FIFA não têm IRRF, IOF, Cide-Tecnologia e PIS/Cofins-Importação nos serviços do exterior; árbitras, jogadoras e voluntários de fora do país não pagam Imposto de Renda; empresas daqui continuam pagando IR sobre o que vendem.",
+     "onde": "Tópico 4, no fim"
+    },
+    {
+     "materia": "rfb-ctn",
+     "nome": "Direito Tributário (CTN)",
+     "titulo": "Um exemplo novo de isenção",
+     "texto": "A lei mostra na prática o que é isenção com prazo e condições, que não pode ser revogada antes do prazo para quem já cumpriu as condições.",
+     "onde": "Tópico 4, no fim"
+    }
+   ]
   }
  ]
 }
