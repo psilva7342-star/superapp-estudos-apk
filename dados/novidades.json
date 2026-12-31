@@ -108,6 +108,49 @@
      "onde": "Tópico 4, no fim"
     }
    ]
+  },
+  {
+   "id": "2026-12-31",
+   "data": "31/12/2026",
+   "titulo": "Streaming, primeiro emprego e habeas corpus",
+   "resumo": "Três leis publicadas em 29/12/2026, conferidas no Portal da Legislação do governo. A regra geral continua no material.",
+   "mudancas": [
+    {
+     "materia": "rfb-legtrib",
+     "nome": "Legislação Tributária",
+     "titulo": "Condecine do streaming (Lei 15.616)",
+     "texto": "Serviços de vídeo pela internet passam a pagar uma Condecine de até 3% da receita bruta, com desconto de até 60% para quem investe em obras brasileiras independentes. Começa a valer no fim de 2027.",
+     "onde": "Tópico 4, no fim"
+    },
+    {
+     "materia": "rfb-ctn",
+     "nome": "Direito Tributário (CTN)",
+     "titulo": "Um exemplo novo de CIDE",
+     "texto": "A Condecine do streaming mostra o que é uma contribuição de intervenção no domínio econômico.",
+     "onde": "Tópico 1, no fim"
+    },
+    {
+     "materia": "rfb-prev",
+     "nome": "Previdenciário",
+     "titulo": "Contrato de primeiro emprego (Lei 15.601)",
+     "texto": "Jovens de 18 a 29 anos sem carteira assinada antes podem ser contratados por 6 a 24 meses, com FGTS de 2% a 6% e contribuição da empresa ao INSS de 10%. Já vale.",
+     "onde": "Tópico 3, no fim"
+    },
+    {
+     "materia": "rfb-publico",
+     "nome": "Direito Público",
+     "titulo": "Sustentação oral no habeas corpus (Lei 15.605)",
+     "texto": "Quem pede o habeas corpus pode pedir para ser avisado da data do julgamento e falar por 15 minutos, inclusive no agravo interno. Já vale.",
+     "onde": "Tópico 1, no fim"
+    },
+    {
+     "materia": "oc-penal",
+     "nome": "Direito Penal",
+     "titulo": "A mesma mudança no habeas corpus",
+     "texto": "Explicada para quem estuda Penal.",
+     "onde": "Tópico 5, no fim"
+    }
+   ]
   }
  ]
 }
